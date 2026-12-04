@@ -4,8 +4,9 @@ import { cmsRepository } from '@/lib/cms';
 import { Locale } from '@/types/portal';
 import { PageHero } from '@/components/ui/PageHero';
 import { SectionHeader } from '@/components/ui/SectionHeader';
-import { ShieldCheck, FileCheck2, Users, Info } from 'lucide-react';
+import { Users, Info, Award, ArrowDown } from 'lucide-react';
 import { LEADERS_DATA } from '@/data/leaders';
+import { CertificatesGallery } from '@/components/ui/CertificatesGallery';
 
 export default async function AboutPage({
   params,
@@ -18,14 +19,13 @@ export default async function AboutPage({
   const t = await getTranslations({ locale, namespace: 'about' });
   const nav = await getTranslations({ locale, namespace: 'nav' });
   const branches = await cmsRepository.getBranches();
-    const groups = branches
-      .map((b) => ({
-        slug: b.slug,
-        title: b.branchName[locale],
-        leaders: LEADERS_DATA.filter((l) => l.branchSlug === b.slug),
-      }))
-      .filter((g) => g.leaders.length > 0);
-  const certificates = await cmsRepository.getCertificates();
+  const groups = branches
+    .map((b) => ({
+      slug: b.slug,
+      title: b.branchName[locale],
+      leaders: LEADERS_DATA.filter((l) => l.branchSlug === b.slug),
+    }))
+    .filter((g) => g.leaders.length > 0);
 
   return (
     <div>
@@ -36,13 +36,23 @@ export default async function AboutPage({
       />
 
       <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-      <div className="flex justify-center">
+        <div className="flex flex-col items-center gap-6">
           <img
             src="/images/brand/logoctrp.png"
             alt="ТОО «РЦШ ПВАСС»"
             className="h-28 sm:h-36 w-auto object-contain"
           />
+
+          <a
+            href="#certificates"
+            className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold shadow-corporate transition-colors group"
+          >
+            <Award className="w-4 h-4 text-rescue-500 shrink-0" />
+            <span>{t('certificatesTitle')}</span>
+            <ArrowDown className="w-4 h-4 text-slate-300 group-hover:translate-y-0.5 transition-transform" />
+          </a>
         </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-8 space-y-5">
             <SectionHeader title={t('historyTitle')} />
@@ -87,75 +97,51 @@ export default async function AboutPage({
         </div>
 
         <div>
-          <SectionHeader title={t('leadershipTitle')} subtitle={t('leadershipNote')} className="mb-8" />
           <div className="space-y-12">
-              <SectionHeader title={t('leadershipTitle')} className="mb-2" />
+            <SectionHeader title={t('leadershipTitle')} className="mb-2" />
 
-              {groups.map((g) => (
-                <div key={g.slug} className="space-y-5">
-                  <h3 className="font-display text-lg font-bold text-navy-900 border-l-4 border-rescue-500 pl-3">
-                    {g.title}
-                  </h3>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {g.leaders.map((l) => (
-                      <div
-                        key={l.id}
-                        className="bg-white rounded-xl p-5 border border-graphite-200 shadow-corporate flex gap-5"
-                      >
-                        {l.photoUrl ? (
-                          <img
-                            src={l.photoUrl}
-                            alt={l.name[locale]}
-                            className="w-28 h-36 rounded-lg object-cover bg-graphite-100 shrink-0"
-                          />
-                        ) : (
-                          <div className="w-28 h-36 rounded-lg bg-graphite-100 flex items-center justify-center shrink-0">
-                            <Users className="w-8 h-8 text-navy-700" />
-                          </div>
-                        )}
-                        <div>
-                          <div className="font-display font-bold text-navy-900">{l.name[locale]}</div>
-                          <div className="text-sm text-rescue-600 font-semibold mt-0.5">{l.position[locale]}</div>
-                          <p className="text-sm text-graphite-700 mt-3 leading-relaxed">{l.description[locale]}</p>
+            {groups.map((g) => (
+              <div key={g.slug} className="space-y-5">
+                <h3 className="font-display text-lg font-bold text-navy-900 border-l-4 border-rescue-500 pl-3">
+                  {g.title}
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {g.leaders.map((l) => (
+                    <div
+                      key={l.id}
+                      className="bg-white rounded-xl p-5 border border-graphite-200 shadow-corporate flex gap-5"
+                    >
+                      {l.photoUrl ? (
+                        <img
+                          src={l.photoUrl}
+                          alt={l.name[locale]}
+                          className="w-28 h-36 rounded-lg object-cover bg-graphite-100 shrink-0"
+                        />
+                      ) : (
+                        <div className="w-28 h-36 rounded-lg bg-graphite-100 flex items-center justify-center shrink-0">
+                          <Users className="w-8 h-8 text-navy-700" />
                         </div>
+                      )}
+                      <div>
+                        <div className="font-display font-bold text-navy-900">{l.name[locale]}</div>
+                        <div className="text-sm text-rescue-600 font-semibold mt-0.5">{l.position[locale]}</div>
+                        <p className="text-sm text-graphite-700 mt-3 leading-relaxed">{l.description[locale]}</p>
                       </div>
-                    ))}
-                  </div>
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </div>
+              </div>
+            ))}
+          </div>
         </div>
 
-        <div>
+        <div id="certificates" className="scroll-mt-28">
           <SectionHeader
             title={t('certificatesTitle')}
             subtitle={t('certificatesNote')}
             className="mb-8"
           />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {certificates.map((cert) => (
-              <div
-                key={cert.id}
-                className="bg-white rounded-xl p-6 border border-graphite-200 shadow-corporate flex flex-col justify-between"
-              >
-                <div>
-                  <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-navy-900 text-white text-xs font-mono font-bold mb-4">
-                    <FileCheck2 className="w-3.5 h-3.5 text-rescue-500" />
-                    <span>{cert.code}</span>
-                  </div>
-                  <h3 className="font-display font-bold text-lg text-navy-900">
-                    {cert.title[locale]}
-                  </h3>
-                  <p className="text-xs text-graphite-600 mt-2">{cert.issuer[locale]}</p>
-                </div>
-
-                <div className="mt-5 pt-4 border-t border-graphite-100 flex items-start gap-2 text-xs text-amber-800">
-                  <ShieldCheck className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
-                  <span>{cert.statusNote[locale]}</span>
-                </div>
-              </div>
-            ))}
-          </div>
+          <CertificatesGallery />
         </div>
       </section>
     </div>
