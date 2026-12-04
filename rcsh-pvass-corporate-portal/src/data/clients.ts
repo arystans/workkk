@@ -1,10 +1,10 @@
 import { ClientPartnerSlot } from '@/types/portal';
 
 /**
- * ЗАКАЗЧИКИ И ПАРТНЁРЫ
- * Логотипы лежат в public/images/clients/<id>.png — чтобы заменить, положите файл с тем же именем
- * (или поменяйте logoUrl). Чтобы добавить клиента — скопируйте любой блок и поменяйте id, category, name, logoUrl.
- * category: 'oil-gas' | 'mining' | 'energy-chem' | 'partners'
+- ЗАКАЗЧИКИ И ПАРТНЁРЫ
+- Логотипы лежат в public/images/clients/<id>.png — чтобы заменить, положите файл с тем же именем
+- (или поменяйте logoUrl). Чтобы добавить клиента — скопируйте любой блок и поменяйте id, category, name, logoUrl.
+- category: 'oil-gas' | 'mining' | 'energy-chem' | 'partners'
  */
 export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
   {
@@ -31,9 +31,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Крупнейшее нефтедобывающее предприятие Казахстана. Обеспечиваем круглосуточную противофонтанную и газоспасательную защиту (H₂S) на ключевых промысловых объектах Тенгиза и Королевского месторождения.',
+      kk: 'Қазақстандағы ең ірі мұнай өндіруші кәсіпорын. Теңіз және Королев кен орындарының негізгі кәсіпшілік объектілерінде тәулік бойы бұрқаққа қарсы және газдан құтқару (H₂S) қорғанысын қамтамасыз етеміз.',
+      en: 'Kazakhstan’s largest oil producer. Providing 24/7 well-control and sour gas (H₂S) rescue protection across key production facilities at the Tengiz and Korolev fields.',
     },
   },
   {
@@ -44,9 +44,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Оператор Северо-Каспийского проекта (месторождение Кашаган). Сопровождаем сложнейшие морские и наземные объекты в условиях сверхвысокого пластового давления и сероводородной среды.',
+      kk: 'Солтүстік Каспий жобасының (Қашаған кен орны) операторы. Жоғары қабат қысымы мен күкіртсутекті орта жағдайындағы аса күрделі теңіз және құрлық объектілерін сүйемелдейміз.',
+      en: 'Operator of the North Caspian Project (Kashagan field). Supporting high-complexity offshore and onshore assets operating under ultra-high reservoir pressure and sour-gas conditions.',
     },
   },
   {
@@ -57,9 +57,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Один из крупнейших нефтегазоконденсатных проектов мира. Гарантируем постоянную боеготовность противофонтанных и газоспасательных подразделений на всех этапах добычи и подготовки углеводородов.',
+      kk: 'Әлемдегі ең ірі мұнай-газ конденсатты жобалардың бірі. Көмірсутектерді өндіру мен дайындаудың барлық кезеңдерінде бұрқаққа қарсы және газдан құтқару бөлімшелерінің тұрақты жауынгерлік әзірлігін қамтамасыз етеміз.',
+      en: 'One of the world’s largest oil and gas-condensate developments. Guaranteeing round-the-clock readiness of well-control and gas rescue teams across all upstream and processing operations.',
     },
   },
   {
@@ -70,9 +70,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Вертикально интегрированная нефтегазовая группа Южно-Тургайского бассейна. Осуществляем комплексную профилактику газонефтеводопроявлений и аварийно-спасательное прикрытие промыслов.',
+      kk: 'Оңтүстік Торғай бассейнінің тігінен интеграцияланған мұнай-газ тобы. Газ-мұнай-су көріністерінің кешенді профилактикасын және кәсіпшіліктерді авариялық-құтқарумен қорғауды жүзеге асырамыз.',
+      en: 'Vertically integrated oil and gas group in the South Turgai Basin. Delivering comprehensive blowout prevention and emergency rescue coverage across field operations.',
     },
   },
   {
@@ -83,9 +83,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Старейшее нефтегазодобывающее предприятие Прикаспия с разветвлённой сетью месторождений. Обеспечиваем оперативное реагирование, профилактический контроль скважин и пожарную безопасность объектов.',
+      kk: 'Кен орындарының тармақталған желісі бар Каспий маңындағы байырғы мұнай-газ өндіруші кәсіпорын. Жедел ден қоюды, ұңғымаларды профилактикалық бақылауды және объектілердің өрт қауіпсіздігін қамтамасыз етеміз.',
+      en: 'Historic Caspian oil and gas producer with an extensive network of fields. Providing rapid emergency response, preventive well monitoring, and industrial fire protection.',
     },
   },
   {
@@ -96,9 +96,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Флагман нефтегазодобычи Актюбинского региона (Жанажол, Кенкияк). Выполняем противофонтанную защиту, газоспасательные работы и обучение производственного персонала промышленной безопасности.',
+      kk: 'Ақтөбе өңірінің мұнай-газ өндіру көшбасшысы (Жаңажол, Кеңқияқ). Бұрқаққа қарсы қорғауды, газдан құтқару жұмыстарын және өндірістік персоналды өнеркәсіптік қауіпсіздікке оқытуды орындаймыз.',
+      en: 'Flagship oil and gas producer of the Aktobe region (Zhanazhol, Kenkiyak). Delivering well-control protection, gas rescue operations, and industrial safety training for field personnel.',
     },
   },
   {
@@ -109,9 +109,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Динамично развивающийся недропользователь месторождений Алибекмола и Кожасай. Поддерживаем безаварийный цикл добычи и переработки газа за счёт постоянного дежурства расчётов «Ак Берен».',
+      kk: 'Әлібекмола және Қожасай кен орындарын игеруші серпінді кәсіпорын. «Ақ Берен» есептоптарының тұрақты кезекшілігі есебінен газ өндіру мен өңдеудің авариясыз циклін қолдаймыз.',
+      en: 'Fast-growing operator of the Alibekmola and Kozhasai fields. Sustaining accident-free oil and gas processing cycles through continuous standby of "Ak Beren" response units.',
     },
   },
   {
@@ -122,9 +122,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Нефтегазовая отрасль', kk: 'Мұнай-газ саласы', en: 'Oil & Gas industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Национальный оператор магистрального нефтепровода Республики Казахстан. Обеспечиваем противопожарную и газоспасательную защиту нефтеперекачивающих станций и резервуарных парков.',
+      kk: 'Қазақстан Республикасының магистральдық мұнай құбыры жөніндегі ұлттық операторы. Мұнай айдау станциялары мен резервуар парктерінің өртке қарсы және газдан құтқару қорғанысын қамтамасыз етеміз.',
+      en: 'National trunk oil pipeline operator of the Republic of Kazakhstan. Providing fire protection and gas rescue coverage across pumping stations and tank farms.',
     },
   },
   {
@@ -135,9 +135,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Горно-металлургическая отрасль', kk: 'Тау-кен металлургия саласы', en: 'Mining & Metallurgy' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Крупнейший горно-обогатительный комбинат Казахстана по добыче и переработке железных руд. Обеспечиваем горноспасательное прикрытие шахт, карьеров и лабораторный контроль рудничной атмосферы.',
+      kk: 'Темір кендерін өндіру және өңдеу жөніндегі Қазақстандағы ең ірі тау-кен байыту комбинаты. Шахталар мен карьерлерді тау-кен құтқарумен қорғауды және кеніш атмосферасын зертханалық бақылауды қамтамасыз етеміз.',
+      en: 'Kazakhstan’s largest iron-ore mining and processing complex. Providing mine rescue coverage for underground mines and open pits alongside laboratory mine-air monitoring.',
     },
   },
   {
@@ -148,9 +148,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Горно-металлургическая отрасль', kk: 'Тау-кен металлургия саласы', en: 'Mining & Metallurgy' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Один из мировых лидеров по производству хромового сырья и ферросплавов (Донской ГОК и заводы). Несём круглосуточную горноспасательную вахту на глубоких горизонтах хромитовых шахт.',
+      kk: 'Хром шикізаты мен ферроқорытпалар өндірісі бойынша әлемдік көшбасшылардың бірі (Дөң ТБК және зауыттар). Хромит шахталарының терең горизонттарында тәулік бойы тау-кен құтқару кезекшілігін атқарамыз.',
+      en: 'Global leader in chrome ore and ferroalloy production (Donskoy GOK and smelters). Maintaining 24/7 mine rescue standby across deep underground chromite mining horizons.',
     },
   },
   {
@@ -161,9 +161,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Горно-металлургическая отрасль', kk: 'Тау-кен металлургия саласы', en: 'Mining & Metallurgy' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Крупный интегрированный производитель цинка, свинца, меди и драгоценных металлов. Защищаем подземные полиметаллические рудники и металлургические комплексы Восточного Казахстана.',
+      kk: 'Мырыш, қорғасын, мыс және бағалы металдардың ірі интеграцияланған өндірушісі. Шығыс Қазақстанның жерасты полиметалл кеніштері мен металлургиялық кешендерін қорғаймыз.',
+      en: 'Major integrated producer of zinc, lead, copper, and precious metals. Safeguarding underground polymetallic mines and metallurgical complexes across East Kazakhstan.',
     },
   },
   {
@@ -174,9 +174,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Горно-металлургическая отрасль', kk: 'Тау-кен металлургия саласы', en: 'Mining & Metallurgy' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Ведущий производитель меди в Казахстане с десятками подземных рудников и обогатительных фабрик. Реализуем полный цикл горноспасательных работ, профилактики аварий и подготовки ВГК.',
+      kk: 'Ондаған жерасты кеніштері мен байыту фабрикалары бар Қазақстандағы жетекші мыс өндіруші. Тау-кен құтқару жұмыстарының, авариялар профилактикасының және ЕТҚК даярлаудың толық циклін іске асырамыз.',
+      en: 'Kazakhstan’s leading copper producer operating dozens of underground mines and concentrators. Executing full-cycle mine rescue operations, accident prevention, and auxiliary rescue team training.',
     },
   },
   {
@@ -187,9 +187,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Горно-металлургическая отрасль', kk: 'Тау-кен металлургия саласы', en: 'Mining & Metallurgy' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Старейший золотодобывающий концерн страны (рудники Аксу, Бестобе, Жолымбет). Обеспечиваем безопасность подземных горных выработок, испытание шахтных канатов и экстренное реагирование.',
+      kk: 'Еліміздің байырғы алтын өндіруші концерні (Ақсу, Бестөбе, Жолымбет кеніштері). Жерасты тау-кен қазбаларының қауіпсіздігін, шахта арқандарын сынауды және шұғыл ден қоюды қамтамасыз етеміз.',
+      en: 'Kazakhstan’s historic gold mining concern (Aksu, Bestobe, and Zholymbet mines). Ensuring underground mine safety, hoist rope testing, and rapid emergency intervention.',
     },
   },
   {
@@ -200,9 +200,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Горно-металлургическая отрасль', kk: 'Тау-кен металлургия саласы', en: 'Mining & Metallurgy' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Крупнейшее предприятие сталелитейного и угольного сектора Карагандинского бассейна. Обеспечиваем повышенную горноспасательную готовность на сверхкатегорийных по газу угольных шахтах.',
+      kk: 'Қарағанды бассейнінің болат құю және көмір секторындағы ең ірі кәсіпорын. Газ бойынша аса санатты көмір шахталарында жоғары тау-кен құтқару әзірлігін қамтамасыз етеміз.',
+      en: 'Flagship steelmaking and coal mining enterprise of the Karaganda Basin. Maintaining heightened mine rescue readiness across high-gas-hazard underground coal mines.',
     },
   },
   {
@@ -213,9 +213,9 @@ export const CLIENTS_PARTNERS_DATA: ClientPartnerSlot[] = [
     role: { ru: 'Химическая промышленность', kk: 'Химия өнеркәсібі', en: 'Chemical industry' },
     isVerifiedOfficial: true,
     note: {
-      ru: 'Заказчик услуг ТОО «РЦШ ПВАСС»',
-      kk: '«КӘАҚҚ РОШ» ЖШС қызметтерінің тапсырыс берушісі',
-      en: 'Client of RCH PMERS LLP services',
+      ru: 'Уникальный химический и горно-перерабатывающий комплекс по выпуску фосфорной продукции и удобрений. Выполняем специализированную газоспасательную и противопожарную защиту химически опасных производств.',
+      kk: 'Фосфор өнімдері мен тыңайтқыштар шығаратын бірегей химиялық және тау-кен өңдеу кешені. Химиялық қауіпті өндірістерді мамандандырылған газдан құтқару және өртке қарсы қорғауды орындаймыз.',
+      en: 'Unique chemical and mining-processing complex producing phosphorus products and fertilizers. Delivering specialized gas rescue and fire protection for chemically hazardous facilities.',
     },
   },
 ];
