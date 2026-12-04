@@ -30,7 +30,8 @@ export interface BranchItem {
   regionName: LocalizedString;
   city: LocalizedString;
   branchName: LocalizedString;
-  coordinates: { x: number; y: number };
+  geo: { lat: number; lon: number };
+  mapLabel?: 'top' | 'bottom' | 'left' | 'right';
   isHeadquarters?: boolean;
   specialization: LocalizedStringArray;
   address: LocalizedString;
@@ -87,4 +88,13 @@ export interface CertificateSlot {
   title: LocalizedString;
   issuer: LocalizedString;
   statusNote: LocalizedString;
+}
+
+export interface LeaderItem {
+  id: string;
+  branchSlug: string; // 'almaty-hq' для центрального аппарата, иначе slug филиала
+  name: LocalizedString;
+  position: LocalizedString;
+  description: LocalizedString;
+  photoUrl: string; // '/images/leaders/файл.jpg', пусто '' = без фото
 }

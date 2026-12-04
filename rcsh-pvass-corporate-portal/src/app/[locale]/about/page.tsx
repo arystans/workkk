@@ -5,6 +5,7 @@ import { Locale } from '@/types/portal';
 import { PageHero } from '@/components/ui/PageHero';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { ShieldCheck, FileCheck2, Users, Info } from 'lucide-react';
+import { LEADERS_DATA } from '@/data/leaders';
 
 export default async function AboutPage({
   params,
@@ -16,6 +17,14 @@ export default async function AboutPage({
 
   const t = await getTranslations({ locale, namespace: 'about' });
   const nav = await getTranslations({ locale, namespace: 'nav' });
+  const branches = await cmsRepository.getBranches();
+    const groups = branches
+      .map((b) => ({
+        slug: b.slug,
+        title: b.branchName[locale],
+        leaders: LEADERS_DATA.filter((l) => l.branchSlug === b.slug),
+      }))
+      .filter((g) => g.leaders.length > 0);
   const certificates = await cmsRepository.getCertificates();
 
   return (
@@ -27,6 +36,13 @@ export default async function AboutPage({
       />
 
       <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <div className="flex justify-center">
+          <img
+            src="/images/brand/logoctrp.png"
+            alt="ТОО «РЦШ ПВАСС»"
+            className="h-28 sm:h-36 w-auto object-contain"
+          />
+        </div>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-8 space-y-5">
             <SectionHeader title={t('historyTitle')} />
@@ -72,26 +88,42 @@ export default async function AboutPage({
 
         <div>
           <SectionHeader title={t('leadershipTitle')} subtitle={t('leadershipNote')} className="mb-8" />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[1, 2, 3].map((slot) => (
-              <div
-                key={slot}
-                className="bg-white rounded-xl p-6 border border-dashed border-graphite-300 flex items-center gap-4"
-              >
-                <div className="w-14 h-14 rounded-full bg-graphite-100 flex items-center justify-center text-navy-700 shrink-0">
-                  <Users className="w-6 h-6" />
-                </div>
-                <div>
-                  <div className="font-display font-bold text-navy-900 text-sm">
-                    [Должность руководителя #{slot}]
+          <div className="space-y-12">
+              <SectionHeader title={t('leadershipTitle')} className="mb-2" />
+
+              {groups.map((g) => (
+                <div key={g.slug} className="space-y-5">
+                  <h3 className="font-display text-lg font-bold text-navy-900 border-l-4 border-rescue-500 pl-3">
+                    {g.title}
+                  </h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {g.leaders.map((l) => (
+                      <div
+                        key={l.id}
+                        className="bg-white rounded-xl p-5 border border-graphite-200 shadow-corporate flex gap-5"
+                      >
+                        {l.photoUrl ? (
+                          <img
+                            src={l.photoUrl}
+                            alt={l.name[locale]}
+                            className="w-28 h-36 rounded-lg object-cover bg-graphite-100 shrink-0"
+                          />
+                        ) : (
+                          <div className="w-28 h-36 rounded-lg bg-graphite-100 flex items-center justify-center shrink-0">
+                            <Users className="w-8 h-8 text-navy-700" />
+                          </div>
+                        )}
+                        <div>
+                          <div className="font-display font-bold text-navy-900">{l.name[locale]}</div>
+                          <div className="text-sm text-rescue-600 font-semibold mt-0.5">{l.position[locale]}</div>
+                          <p className="text-sm text-graphite-700 mt-3 leading-relaxed">{l.description[locale]}</p>
+                        </div>
+                      </div>
+                    ))}
                   </div>
-                  <div className="text-xs text-graphite-600 mt-1">
-                    [ФИО и биография — добавить после подтверждения]
-                  </div>
                 </div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
         </div>
 
         <div>

@@ -52,7 +52,7 @@ export default async function ServicesPage({
               key={service.slug}
               className="bg-white rounded-2xl p-6 sm:p-8 border border-graphite-200 shadow-corporate grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
             >
-              <div className="lg:col-span-8 space-y-4">
+              <div className="lg:col-span-12 space-y-4">
                 <div className="flex items-center gap-3">
                   <div className="w-11 h-11 rounded-xl bg-navy-900 text-rescue-500 flex items-center justify-center">
                     <Icon className="w-5 h-5" />
@@ -84,14 +84,6 @@ export default async function ServicesPage({
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
-              </div>
-
-              <div className="lg:col-span-4">
-                <img
-                  src={service.imageUrl}
-                  alt={service.title[locale]}
-                  className="w-full rounded-xl border border-graphite-200 bg-navy-900"
-                />
               </div>
             </div>
           );

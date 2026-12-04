@@ -58,7 +58,13 @@ export function ClientsFilterClient({ items, locale, labels }: ClientsFilterClie
           >
             <div>
               <div className="h-16 rounded-lg bg-graphite-50 border border-dashed border-graphite-200 flex items-center justify-center px-4 mb-4">
-                {item.isVerifiedOfficial ? (
+                {item.logoUrl ? (
+                  <img
+                    src={item.logoUrl}
+                    alt={item.name[locale]}
+                    className="max-h-16 max-w-full w-auto object-contain"
+                  />
+                ) : item.isVerifiedOfficial ? (
                   <div className="flex items-center gap-2 font-display font-extrabold text-navy-900 text-lg">
                     <ShieldCheck className="w-6 h-6 text-rescue-600" />
                     <span>{item.name[locale]}</span>

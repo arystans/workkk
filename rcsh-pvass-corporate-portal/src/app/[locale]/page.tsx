@@ -295,17 +295,22 @@ export default async function HomePage({
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {clients.slice(0, 4).map((slot) => (
-              <div
-                key={slot.id}
-                className="rounded-xl border border-graphite-200 bg-graphite-50 p-5 flex flex-col justify-between"
-              >
-                <div className="font-display font-bold text-navy-900 text-sm">
-                  {slot.name[locale]}
+            {clients
+              .filter((slot) => slot.logoUrl)
+              .slice(0, 8)
+              .map((slot) => (
+                <div
+                  key={slot.id}
+                  className="rounded-xl border border-graphite-200 bg-white p-4 h-28 flex items-center justify-center"
+                >
+                  <img
+                    src={slot.logoUrl}
+                    alt={slot.name[locale]}
+                    title={slot.name[locale]}
+                    className="max-h-16 max-w-full w-auto object-contain"
+                  />
                 </div>
-                <div className="text-xs text-graphite-600 mt-2">{slot.role[locale]}</div>
-              </div>
-            ))}
+              ))}
           </div>
         </div>
       </section>
