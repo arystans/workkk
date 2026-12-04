@@ -14,9 +14,11 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-navy-800 flex items-center justify-center border border-white/10">
-                <Shield className="w-5 h-5 text-rescue-500" />
-              </div>
+              <img
+                  src="/images/brand/logo.png"
+                  alt="РЦШ ПВАСС"
+                  className="h-10 w-auto object-contain bg-white rounded-lg p-1"
+                />
               <span className="font-display font-extrabold text-lg text-white">
                 ТОО «РЦШ ПВАСС»
               </span>

@@ -71,9 +71,11 @@ export function Header() {
       <div className="bg-white/95 backdrop-blur-md border-b border-graphite-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3 flex items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-3 group shrink-0">
-            <div className="w-11 h-11 rounded-lg bg-navy-900 flex items-center justify-center text-white shadow-sm group-hover:bg-navy-800 transition-colors border border-navy-700">
-              <Shield className="w-6 h-6 text-rescue-500" />
-            </div>
+            <img
+              src="/images/brand/logo.png"
+              alt="РЦШ ПВАСС"
+              className="h-11 w-auto object-contain"
+            />
             <div className="leading-tight">
               <div className="font-display font-extrabold text-base sm:text-lg text-navy-900 tracking-tight">
                 РЦШ ПВАСС
